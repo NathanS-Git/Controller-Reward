@@ -1,3 +1,6 @@
 controller-reward/*
 MUJOCO_LOG.TXT
+.jax_cache/
+__pycache__/
+checkpoints/
 

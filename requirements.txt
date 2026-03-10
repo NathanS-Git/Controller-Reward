@@ -1,0 +1,8 @@
+mujoco>=3.0.0
+mujoco-mjx>=3.0.0
+numpy>=1.24.0
+torch>=2.0.0
+pygame>=2.5.0
+
+# JAX with CUDA 12 support (RTX 4070 Super / any CUDA 12 card):
+#   pip install "jax[cuda12]"
